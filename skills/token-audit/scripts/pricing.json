@@ -8,6 +8,7 @@
     "cache_write_12h": 2.5
   },
   "models": {
+    "gpt-6.3-astra": {"input": 8, "output": 40, "cache_read": 0.05},
     "gpt-6.2-astra": {"input": 8, "output": 40, "cache_read": 0.05},
     "gpt-6.2-sol": {"input": 2, "output": 10, "cache_read": 0.05},
     "gpt-6.1-sol": {"input": 2, "output": 10, "cache_read": 0.05},
